@@ -1,2 +1,55 @@
-#hide .env
+# Secrets
+.env
 *.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Tooling caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Downloaded datasets (re-downloaded by the notebooks)
+MNIST/
+data/
+
+# Model weights, checkpoints and training outputs
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.pkl
+*.joblib
+checkpoints/
+outputs/
+results/
+runs/
+wandb/
+mlruns/
+lightning_logs/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
