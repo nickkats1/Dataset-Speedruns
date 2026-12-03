@@ -40,7 +40,7 @@ Each notebook is one timed run. I wrote it from a blank file with no templates a
 4. **You cannot repeat dataset's with the same exact tasks**: If you speed run MNIST for image classification, you must do a different task if you use the same dataset.
 5. **You can use notebooks**
 6. **You must post your recording when done or notebooks with documented times**
-
+7. **You Cannot post something different compared to what was in your run**: You cannot go back and edit your notebook from your speed run to make it look `nice`. If you git commit the run and the notebook was left with no output cells, that is ok, you can run them. You cannot change source code.
 
 
 ---
